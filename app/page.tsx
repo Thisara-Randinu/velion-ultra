@@ -384,7 +384,10 @@ export default function Home() {
               <motion.div className="battery-assembly battery-desktop-scene" initial={{ opacity: 0, x: 36, scale: .96 }} whileInView={{ opacity: 1, x: 0, scale: 1 }} viewport={{ amount: .25 }} transition={{ duration: .8, ease: [0.22, 1, 0.36, 1] }}>
                 <Image src="/images/velion-ultra/details/battery-module.svg" alt="Velion Ultra internal battery module" width={1000} height={700} sizes="(max-width: 900px) 90vw, 46vw" />
                 <motion.div className="battery-energy-path" animate={{ opacity: batteryMode === "Wired" ? 1 : batteryMode === "Wireless" ? .72 : .42 }} transition={{ duration: .35 }} />
-                <span className="battery-charge-label">{batteryMode === "Endurance" ? "86% READY" : batteryMode === "Wired" ? "80 W" : "30 W"}</span>
+                <div className="battery-readout" aria-live="polite">
+                  <span>{batteryMode === "Endurance" ? "Battery capacity" : batteryMode + " charging"}</span>
+                  <strong>{batteryMode === "Endurance" ? "5,500 mAh" : batteryMode === "Wired" ? "80 W" : "30 W"}</strong>
+                </div>
               </motion.div>
               <div className="battery-mobile-scene">
                 <Image src="/images/velion-ultra/details/battery-module.svg" alt="Velion Ultra internal battery module" width={1000} height={700} sizes="90vw" />
@@ -395,7 +398,7 @@ export default function Home() {
               </div>
               <AnimatePresence mode="wait">
                 <motion.div key={batteryMode} className="battery-specs" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: .35 }}>
-                  {batteryMode === "Endurance" ? <><div><strong>5,500</strong><span>mAh battery capacity</span></div><div><strong>86%</strong><span>Intelligent power optimization</span></div><div><strong>Long day</strong><span>Adaptive energy management</span></div></> : batteryMode === "Wired" ? <><div><strong>80 W</strong><span>Wired charging</span></div><div><strong>USB-C</strong><span>High-speed connection</span></div><div><strong>Fast</strong><span>Convenient recharge</span></div></> : <><div><strong>30 W</strong><span>Wireless charging</span></div><div><strong>Cable-free</strong><span>Everyday convenience</span></div><div><strong>Qi2 ready</strong><span>Effortless alignment</span></div></>}
+                  {batteryMode === "Endurance" ? <><div><strong>5,500</strong><span>mAh battery capacity</span></div><div><strong>80 W</strong><span>Wired charging</span></div><div><strong>30 W</strong><span>Wireless charging</span></div></> : batteryMode === "Wired" ? <><div><strong>80 W</strong><span>Wired charging</span></div><div><strong>USB-C</strong><span>High-speed connection</span></div><div><strong>Fast</strong><span>Convenient recharge</span></div></> : <><div><strong>30 W</strong><span>Wireless charging</span></div><div><strong>Cable-free</strong><span>Everyday convenience</span></div><div><strong>Qi2 ready</strong><span>Effortless alignment</span></div></>}
                 </motion.div>
               </AnimatePresence>
             </section>

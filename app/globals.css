@@ -429,3 +429,14 @@ canvas { touch-action:pan-y; }
     scroll-margin-top:60px;
   }
 }
+
+.battery-readout { position:absolute; right:5%; top:1%; min-width:140px; display:flex; flex-direction:column; gap:5px; padding:14px 18px; border:1px solid #d1d0cb; border-radius:14px; background:#faf9f6; color:#17181d; box-shadow:0 8px 24px rgba(0,0,0,.08); }
+.battery-readout span { font-size:13px; font-weight:550; color:#55545c; }
+.battery-readout strong { font-size:clamp(30px,3.5vw,56px); line-height:1; letter-spacing:-.06em; }
+@media(min-width:901px) {
+ .battery-chapter .battery-specs strong { font-size:clamp(34px,4vw,64px); }
+ .battery-chapter .battery-specs span { font-size:16px; color:#55545c; }
+ .battery-chapter .battery-selector button { font-size:15px; }
+ .battery-chapter .battery-description { color:#515158; }
+}
+@media(max-width:900px) { .battery-readout { display:none; } }
