@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="bar" x1="0" x2="1"><stop stop-color="#35373e"/><stop offset=".5" stop-color="#777982"/><stop offset="1" stop-color="#24262c"/></linearGradient><radialGradient id="glass"><stop stop-color="#b6a5e8"/><stop offset=".08" stop-color="#343340"/><stop offset=".42" stop-color="#090a0d"/><stop offset=".72" stop-color="#25262e"/><stop offset="1" stop-color="#08090b"/></radialGradient></defs>
+<rect width="1200" height="800" fill="#09090b"/>
+<rect x="105" y="250" width="990" height="300" rx="150" fill="url(#bar)" stroke="#9a9ca4" stroke-width="10"/>
+<g><circle cx="360" cy="400" r="118" fill="#a5a7af" stroke="#4f5158" stroke-width="12"/><circle cx="360" cy="400" r="86" fill="url(#glass)" stroke="#08090b" stroke-width="18"/><circle cx="600" cy="400" r="118" fill="#a5a7af" stroke="#4f5158" stroke-width="12"/><circle cx="600" cy="400" r="86" fill="url(#glass)" stroke="#08090b" stroke-width="18"/><circle cx="840" cy="400" r="118" fill="#a5a7af" stroke="#4f5158" stroke-width="12"/><circle cx="840" cy="400" r="86" fill="url(#glass)" stroke="#08090b" stroke-width="18"/></g>
+<circle cx="990" cy="400" r="22" fill="#d9d7dc" stroke="#55575f" stroke-width="8"/>
+</svg>

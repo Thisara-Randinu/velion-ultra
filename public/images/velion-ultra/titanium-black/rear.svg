@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1400" viewBox="0 0 720 1400">
+<defs><linearGradient id="f" x1="0" x2="1"><stop stop-color="#3b3d44"/><stop offset=".5" stop-color="#9a9ca4"/><stop offset="1" stop-color="#303239"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#292b31"/><stop offset=".55" stop-color="#1a1b20"/><stop offset="1" stop-color="#111216"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<ellipse cx="360" cy="1328" rx="250" ry="34" fill="#000" opacity=".5" filter="url(#s)"/>
+<rect x="118" y="42" width="484" height="1228" rx="92" fill="url(#f)"/>
+<rect x="132" y="56" width="456" height="1200" rx="82" fill="url(#b)" stroke="#55575f" stroke-width="3"/>
+<rect x="176" y="112" width="368" height="180" rx="68" fill="#24262c" stroke="#62646d" stroke-width="4"/>
+<g><circle cx="280" cy="202" r="72" fill="#a5a7af" stroke="#4f5158" stroke-width="8"/><circle cx="280" cy="202" r="52" fill="#08090b"/><circle cx="280" cy="202" r="24" fill="#171925"/><circle cx="430" cy="202" r="72" fill="#a5a7af" stroke="#4f5158" stroke-width="8"/><circle cx="430" cy="202" r="52" fill="#08090b"/><circle cx="430" cy="202" r="24" fill="#171925"/><circle cx="510" cy="202" r="24" fill="#d8d6dc" stroke="#4f5158" stroke-width="6"/></g>
+<circle cx="360" cy="390" r="18" fill="#b6a5e8" opacity=".78"/><text x="360" y="1128" text-anchor="middle" fill="#9d9fa7" font-family="Arial" font-size="28" letter-spacing="12">VELION</text>
+</svg>

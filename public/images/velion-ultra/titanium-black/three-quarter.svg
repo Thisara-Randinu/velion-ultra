@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1400" viewBox="0 0 900 1400">
+<defs>
+  <linearGradient id="frame" x1="0" x2="1"><stop stop-color="#303238"/><stop offset=".22" stop-color="#aeb0b6"/><stop offset=".48" stop-color="#555860"/><stop offset=".78" stop-color="#1c1d21"/><stop offset="1" stop-color="#aeb0b6"/></linearGradient>
+  <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#303239"/><stop offset=".55" stop-color="#1a1b20"/><stop offset="1" stop-color="#111216"/></linearGradient>
+  <linearGradient id="glass" x1=".15" y1="0" x2=".85" y2="1"><stop stop-color="#0a0b0f"/><stop offset=".58" stop-color="#24212e"/><stop offset=".78" stop-color="#8f86a9"/><stop offset="1" stop-color="#14151a"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<ellipse cx="450" cy="1322" rx="270" ry="34" fill="#000" opacity=".5" filter="url(#shadow)"/>
+<g transform="rotate(-8 450 700)">
+  <rect x="150" y="58" width="600" height="1244" rx="96" fill="url(#frame)"/>
+  <rect x="168" y="76" width="564" height="1208" rx="82" fill="#090a0d"/>
+  <rect x="182" y="90" width="536" height="1180" rx="72" fill="url(#glass)" stroke="#777982" stroke-width="3"/>
+  <circle cx="450" cy="132" r="13" fill="#07080b"/>
+  <rect x="202" y="104" width="496" height="148" rx="74" fill="#24262c" stroke="#777982" stroke-width="4"/>
+  <g>
+    <circle cx="300" cy="178" r="50" fill="#a8aab1" stroke="#4c4e55" stroke-width="8"/>
+    <circle cx="300" cy="178" r="34" fill="#08090b"/><circle cx="300" cy="178" r="15" fill="#171925"/>
+    <circle cx="420" cy="178" r="50" fill="#a8aab1" stroke="#4c4e55" stroke-width="8"/>
+    <circle cx="420" cy="178" r="34" fill="#08090b"/><circle cx="420" cy="178" r="15" fill="#171925"/>
+    <circle cx="540" cy="178" r="50" fill="#a8aab1" stroke="#4c4e55" stroke-width="8"/>
+    <circle cx="540" cy="178" r="34" fill="#08090b"/><circle cx="540" cy="178" r="15" fill="#171925"/>
+  </g>
+  <circle cx="628" cy="178" r="16" fill="#d9d7de" stroke="#555760" stroke-width="5"/>
+  <text x="450" y="1088" text-anchor="middle" fill="#9698a1" font-family="Arial" font-size="26" letter-spacing="12">VELION</text>
+  
+  
+</g>
+</svg>

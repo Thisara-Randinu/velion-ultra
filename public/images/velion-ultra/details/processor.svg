@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+<defs><linearGradient id="m" x1="0" x2="1"><stop stop-color="#656770"/><stop offset=".45" stop-color="#c0c1c7"/><stop offset=".72" stop-color="#6f7078"/><stop offset="1" stop-color="#35363d"/></linearGradient><radialGradient id="c"><stop stop-color="#292a31"/><stop offset=".72" stop-color="#111217"/><stop offset="1" stop-color="#08090b"/></radialGradient></defs>
+<rect width="900" height="900" rx="120" fill="#15161a"/><rect x="68" y="68" width="764" height="764" rx="88" fill="url(#m)" stroke="#777982" stroke-width="10"/><rect x="118" y="118" width="664" height="664" rx="70" fill="url(#c)" stroke="#55575f" stroke-width="6"/>
+<g fill="none" stroke="#7771a0" stroke-width="3" opacity=".72"><path d="M118 250H310V118"/><path d="M782 250H590V118"/><path d="M118 650H310V782"/><path d="M782 650H590V782"/><path d="M450 118V782"/><path d="M118 450H782"/></g>
+<rect x="300" y="300" width="300" height="300" rx="30" fill="#25262d" stroke="#a5a7af" stroke-width="8"/><text x="450" y="420" text-anchor="middle" fill="#aaa" font-family="Arial" font-size="30" letter-spacing="10">VELION</text><text x="450" y="500" text-anchor="middle" fill="#f4f3ef" font-family="Arial" font-size="54" font-weight="700" letter-spacing="-2">V1 ULTRA</text>
+</svg>

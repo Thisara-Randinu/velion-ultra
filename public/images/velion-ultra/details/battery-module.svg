@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<defs>
+  <linearGradient id="steel" x1="0" x2="1"><stop stop-color="#777982"/><stop offset=".45" stop-color="#e1e1df"/><stop offset=".7" stop-color="#777982"/><stop offset="1" stop-color="#42444b"/></linearGradient>
+  <linearGradient id="cell" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f1f1ee"/><stop offset=".7" stop-color="#c4c4c0"/><stop offset="1" stop-color="#9d9e9a"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<ellipse cx="500" cy="640" rx="390" ry="28" fill="#8d8d88" opacity=".24" filter="url(#shadow)"/>
+<g transform="translate(170 100)">
+  <rect x="0" y="0" width="660" height="500" rx="62" fill="url(#steel)" stroke="#8e9097" stroke-width="8"/>
+  <rect x="48" y="48" width="564" height="404" rx="42" fill="#e4e4df" stroke="#b6b7b2" stroke-width="5"/>
+  <rect x="92" y="88" width="476" height="324" rx="28" fill="#25262b" stroke="#777982" stroke-width="5"/>
+  <g>
+    <rect x="122" y="118" width="112" height="264" rx="18" fill="url(#cell)" stroke="#aaa"/>
+    <rect x="250" y="118" width="112" height="264" rx="18" fill="url(#cell)" stroke="#aaa"/>
+    <rect x="378" y="118" width="112" height="264" rx="18" fill="url(#cell)" stroke="#aaa"/>
+  </g>
+  <rect x="94" y="416" width="472" height="18" rx="9" fill="#b6a5e8"/>
+  <path d="M34 86H0M626 86h34M34 414H0M626 414h34" stroke="#777982" stroke-width="8"/>
+  <circle cx="660" cy="250" r="10" fill="#b6a5e8"/>
+</g>
+</svg>
